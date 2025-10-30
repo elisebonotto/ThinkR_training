@@ -3,3 +3,5 @@
 ^dev_history\.R$
 ^LICENSE\.md$
 ^dev$
+^data-raw$
+^extdata$

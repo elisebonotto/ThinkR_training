@@ -1,0 +1,49 @@
+---
+title: "how-to-use-my-package"
+output: rmarkdown::html_vignette
+vignette: >
+  %\VignetteIndexEntry{how-to-use-my-package}
+  %\VignetteEngine{knitr::rmarkdown}
+  %\VignetteEncoding{UTF-8}
+---
+
+```{r, include = FALSE}
+knitr::opts_chunk$set(
+  collapse = TRUE,
+  comment = "#>"
+)
+```
+
+Call the package with :
+```{r setup}
+library(elisebo)
+```
+
+The first function defined in this package converts character strings to uppercase:
+
+```{r}
+convert_to_uppercase("elise")
+```
+
+If you don't specify an input, there is a default value : 
+```{r}
+convert_to_uppercase()
+```
+
+
+The second function defined in this package calculates the mean of a vector.
+```{r}
+calculate_mean(c(3,4,8))
+```
+
+If there is a NA value, it's omit :
+```{r}
+calculate_mean(c(10,8,NA))
+```
+
+The package also contains a dataset about the tasks of some employees : 
+```{r}
+data("tasks",package="elisebo")
+tasks
+```
+
