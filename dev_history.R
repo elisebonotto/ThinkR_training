@@ -1,0 +1,8 @@
+usethis::use_build_ignore("dev_history.R")
+usethis::use_gpl3_license()
+usethis::use_r("calculate_mean")
+usethis::use_r("convert_to_uppercase")
+devtools::load_all()
+attachment::att_amend_desc()
+usethis::use_testthat()
+usethis::use_test("convert_to_uppercase")
